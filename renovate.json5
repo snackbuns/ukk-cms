@@ -15,7 +15,6 @@
     },
     {
       matchUpdateTypes: ["major"],
-      automerge: false,
       prBodyNotes: [
         ":warning: **メジャーバージョンの更新が含まれます。CHANGELOG を確認してください。**",
       ],
