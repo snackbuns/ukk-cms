@@ -1,5 +1,7 @@
 {
-  automerge: false,
+  automerge: true,
+  automergeType: "pr",
+  baseBranchPatterns: ["main"],
   dependencyDashboard: false,
   labels: ["dependencies"],
   minimumReleaseAge: "7 days",
@@ -13,6 +15,7 @@
     },
     {
       matchUpdateTypes: ["major"],
+      automerge: false,
       prBodyNotes: [
         ":warning: **メジャーバージョンの更新が含まれます。CHANGELOG を確認してください。**",
       ],
@@ -22,13 +25,13 @@
       allowedVersions: "<7",
     },
   ],
+  platformAutomerge: false,
   prBodyTemplate: "{{{header}}}{{{notes}}}{{{table}}}{{{changelogs}}}",
   prConcurrentLimit: 0,
   prHourlyLimit: 0,
   rangeStrategy: "bump",
-  rebaseWhen: "conflicted",
+  rebaseWhen: "behind-base-branch",
   semanticCommits: "enabled",
-  separateMajorMinor: false,
   timezone: "Asia/Tokyo",
   reviewers: ["yuma-shin"],
 }
